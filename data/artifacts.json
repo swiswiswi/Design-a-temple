@@ -1,0 +1,861 @@
+{
+  "siteTitle": "設計一間廟｜文物典藏",
+  "siteSubtitle": "館藏精選文物",
+  "zones": [
+    {
+      "id": "woodcarving",
+      "name": "木雕"
+    },
+    {
+      "id": "painting",
+      "name": "彩繪"
+    },
+    {
+      "id": "vessel",
+      "name": "器物"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "WOOD_01",
+      "zone": "woodcarving",
+      "name": "楣",
+      "image": "images/WOOD_01.jpg",
+      "fields": {
+        "尺寸": "寬(X) 456 x 高(Y) 31x 厚(Z) 10.5",
+        "製作年代": "民國54年（1965）",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_01.pdf"
+    },
+    {
+      "id": "WOOD_02",
+      "zone": "woodcarving",
+      "name": "頭巾",
+      "image": "images/WOOD_02.jpg",
+      "fields": {
+        "尺寸": "寬(X) 68 x 高(Y) 20.6 x 厚(Z) 8",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_02.pdf"
+    },
+    {
+      "id": "WOOD_03",
+      "zone": "woodcarving",
+      "name": "穿材",
+      "image": "images/WOOD_03.jpg",
+      "fields": {
+        "尺寸": "寬X(89.6)ｘ高Z(22.2)ｘ厚Y(6.8)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕",
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_03.pdf"
+    },
+    {
+      "id": "WOOD_04",
+      "zone": "woodcarving",
+      "name": "束/看隨",
+      "image": "images/WOOD_04.jpg",
+      "fields": {
+        "尺寸": "寬X(59)x 高Y(18.8)x 厚Z(5)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_04.pdf"
+    },
+    {
+      "id": "WOOD_05",
+      "zone": "woodcarving",
+      "name": "束/看隨",
+      "image": "images/WOOD_05.jpg",
+      "fields": {
+        "尺寸": "寬X(54.3)ｘ高Z(18.2)ｘ厚Y(6)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_05.pdf"
+    },
+    {
+      "id": "WOOD_06",
+      "zone": "woodcarving",
+      "name": "束/看隨",
+      "image": "images/WOOD_06.jpg",
+      "fields": {
+        "尺寸": "寬X(40.7)ｘ高Z(19)ｘ厚Y(8)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_06.pdf"
+    },
+    {
+      "id": "WOOD_07",
+      "zone": "woodcarving",
+      "name": "壽樑",
+      "image": "images/WOOD_07.jpg",
+      "fields": {
+        "尺寸": "寬X(360.7)ｘ高Y(18)ｘ厚Z(16.6)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_07.pdf"
+    },
+    {
+      "id": "WOOD_08",
+      "zone": "woodcarving",
+      "name": "通樑",
+      "image": "images/WOOD_08.jpg",
+      "fields": {
+        "尺寸": "寬X(373)ｘ高Y(34.5)ｘ厚Z(33)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_08.pdf"
+    },
+    {
+      "id": "WOOD_09",
+      "zone": "woodcarving",
+      "name": "六角斗",
+      "image": "images/WOOD_09.jpg",
+      "fields": {
+        "尺寸": "寬X(14.5)ｘ高Z(10.4)ｘ厚Y(18.5)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_09.pdf"
+    },
+    {
+      "id": "WOOD_10",
+      "zone": "woodcarving",
+      "name": "八角斗",
+      "image": "images/WOOD_10.jpg",
+      "fields": {
+        "尺寸": "寬X(21)ｘ高Z(12.5)ｘ厚Y(17.5)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_10.pdf"
+    },
+    {
+      "id": "WOOD_11",
+      "zone": "woodcarving",
+      "name": "栱",
+      "image": "images/WOOD_11.jpg",
+      "fields": {
+        "尺寸": "寬X(96.5)ｘ高Z(16)ｘ厚Y(6)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_11.pdf"
+    },
+    {
+      "id": "WOOD_12",
+      "zone": "woodcarving",
+      "name": "桃彎斗",
+      "image": "images/WOOD_12.jpg",
+      "fields": {
+        "尺寸": "寬X(14.5)ｘ高Z(17.2)ｘ厚Y(20.9)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_12.pdf"
+    },
+    {
+      "id": "WOOD_13",
+      "zone": "woodcarving",
+      "name": "栱",
+      "image": "images/WOOD_13.jpg",
+      "fields": {
+        "尺寸": "寬X(48.3)ｘ高Z(21)ｘ厚Y(6)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "陰刻"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_13.pdf"
+    },
+    {
+      "id": "WOOD_14",
+      "zone": "woodcarving",
+      "name": "栱﹝原清單：屐﹙附斗﹚﹞(改為：通屐)",
+      "image": "images/WOOD_14.jpg",
+      "fields": {
+        "尺寸": "寬X(76.2)ｘ高Y(23.1)ｘ厚Z(19)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_14.pdf"
+    },
+    {
+      "id": "WOOD_15",
+      "zone": "woodcarving",
+      "name": "栱（原清單：瓜筒、拱、斗仔雞舌、插角草花）",
+      "image": "images/WOOD_15.jpg",
+      "fields": {
+        "尺寸": "寬X(48.6)ｘ高Z(15.1)ｘ厚Y(6)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_15.pdf"
+    },
+    {
+      "id": "WOOD_16",
+      "zone": "woodcarving",
+      "name": "豎材",
+      "image": "images/WOOD_16.jpg",
+      "fields": {
+        "尺寸": "寬X(19)ｘ高Z(32)ｘ厚Y(10)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_16.pdf"
+    },
+    {
+      "id": "WOOD_17",
+      "zone": "woodcarving",
+      "name": "豎材",
+      "image": "images/WOOD_17.jpg",
+      "fields": {
+        "尺寸": "寬X(18)ｘ高Z(32.5)ｘ厚Y(10)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_17.pdf"
+    },
+    {
+      "id": "WOOD_18",
+      "zone": "woodcarving",
+      "name": "豎材",
+      "image": "images/WOOD_18.jpg",
+      "fields": {
+        "尺寸": "寬X(18)ｘ高Z(33.6)ｘ厚Y(6.7)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_18.pdf"
+    },
+    {
+      "id": "WOOD_19",
+      "zone": "woodcarving",
+      "name": "豎材",
+      "image": "images/WOOD_19.jpg",
+      "fields": {
+        "尺寸": "寬X(18)ｘ高Z(33)ｘ厚Y(8)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_19.pdf"
+    },
+    {
+      "id": "WOOD_20",
+      "zone": "woodcarving",
+      "name": "通隨",
+      "image": "images/WOOD_20.jpg",
+      "fields": {
+        "尺寸": "寬X(100.7)ｘ高Z(19.5)ｘ厚Y(5.9)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_20.pdf"
+    },
+    {
+      "id": "WOOD_21",
+      "zone": "woodcarving",
+      "name": "通隨",
+      "image": "images/WOOD_21.jpg",
+      "fields": {
+        "尺寸": "寬X(101.4)ｘ高Z(19.8)ｘ厚Y(6.8)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_21.pdf"
+    },
+    {
+      "id": "WOOD_22",
+      "zone": "woodcarving",
+      "name": "插角",
+      "image": "images/WOOD_22.jpg",
+      "fields": {
+        "尺寸": "寬X(54)ｘ高Z(32.2)ｘ厚Y(8)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_22.pdf"
+    },
+    {
+      "id": "WOOD_23",
+      "zone": "woodcarving",
+      "name": "插角",
+      "image": "images/WOOD_23.jpg",
+      "fields": {
+        "尺寸": "寬X(43.7)ｘ高Y(31.7)ｘ厚Z(5.9)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_23.pdf"
+    },
+    {
+      "id": "WOOD_24",
+      "zone": "woodcarving",
+      "name": "格心",
+      "image": "images/WOOD_24.jpg",
+      "fields": {
+        "尺寸": "寬X(51.5)ｘ高Z(104)ｘ厚Y(4)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_24.pdf"
+    },
+    {
+      "id": "WOOD_25",
+      "zone": "woodcarving",
+      "name": "格心",
+      "image": "images/WOOD_25.jpg",
+      "fields": {
+        "尺寸": "寬X(52)ｘ高Z(104.3)ｘ厚Y(3.8)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_25.pdf"
+    },
+    {
+      "id": "WOOD_26",
+      "zone": "woodcarving",
+      "name": "通隨",
+      "image": "images/WOOD_26.jpg",
+      "fields": {
+        "尺寸": "寬X(211.3)ｘ高Z(20.5)ｘ厚Y(5.5)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_26.pdf"
+    },
+    {
+      "id": "WOOD_27",
+      "zone": "woodcarving",
+      "name": "插角",
+      "image": "images/WOOD_27.jpg",
+      "fields": {
+        "尺寸": "寬X(65.3)ｘ高Z(45.3)ｘ厚Y(13.2)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_27.pdf"
+    },
+    {
+      "id": "PAINTING_01",
+      "zone": "painting",
+      "name": "格扇",
+      "image": "images/PAINTING_01.jpg",
+      "fields": {
+        "尺寸": "寬X(70)x高Y(264.5)x厚Z(8)",
+        "製作年代": "民國54年（1965）",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他（螺鈿）"
+          ],
+          "checked": [
+            "浮雕",
+            "素平",
+            "其他（螺鈿）"
+          ]
+        }
+      },
+      "pdf": "pdfs/PAINTING_01.pdf"
+    },
+    {
+      "id": "PAINTING_02",
+      "zone": "painting",
+      "name": "格扇",
+      "image": "images/PAINTING_02.jpg",
+      "fields": {
+        "尺寸": "寬X(70)x高Y(265)x厚Z(8)",
+        "製作年代": "民國54年（1965）",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他（螺鈿）"
+          ],
+          "checked": [
+            "浮雕",
+            "素平",
+            "其他（螺鈿）"
+          ]
+        }
+      },
+      "pdf": "pdfs/PAINTING_02.pdf"
+    },
+    {
+      "id": "PAINTING_03",
+      "zone": "painting",
+      "name": "雙開板門",
+      "image": "images/PAINTING_03.jpg",
+      "fields": {
+        "尺寸": "寬X(67.8)x高Y(263.5)x厚Z(7.9)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/PAINTING_03.pdf"
+    },
+    {
+      "id": "PAINTING_04",
+      "zone": "painting",
+      "name": "雙開板門",
+      "image": "images/PAINTING_04.jpg",
+      "fields": {
+        "尺寸": "寬X(67.4)x高Y(263.4)x厚Z(8.1)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/PAINTING_04.pdf"
+    },
+    {
+      "id": "ARTIFACT_01",
+      "zone": "vessel",
+      "name": "神筊",
+      "image": "images/ARTIFACT_01.jpg",
+      "fields": {
+        "尺寸": "寬X(5.7)x高Z(2.8)x厚Y(1)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/ARTIFACT_01.pdf"
+    },
+    {
+      "id": "ARTIFACT_02",
+      "zone": "vessel",
+      "name": "燈籠",
+      "image": "images/ARTIFACT_02.jpg",
+      "fields": {
+        "尺寸": "寬X(45)x高Z(65)x厚Y(45)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他（雨傘式骨架）"
+          ],
+          "checked": [
+            "其他（雨傘式骨架）"
+          ]
+        }
+      },
+      "pdf": "pdfs/ARTIFACT_02.pdf"
+    },
+    {
+      "id": "ARTIFACT_03",
+      "zone": "vessel",
+      "name": "燈籠",
+      "image": "images/ARTIFACT_03.jpg",
+      "fields": {
+        "尺寸": "寬X(45)x高Z(69.5)x厚Y(45)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他（雨傘式骨架）"
+          ],
+          "checked": [
+            "其他（雨傘式骨架）"
+          ]
+        }
+      },
+      "pdf": "pdfs/ARTIFACT_03.pdf"
+    },
+    {
+      "id": "ARTIFACT_04",
+      "zone": "vessel",
+      "name": "神將帽",
+      "image": "images/ARTIFACT_04.jpg",
+      "fields": {
+        "尺寸": "寬X(86.7)x高Z(79.5)x厚Y(48)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他（凸紋）"
+          ],
+          "checked": [
+            "其他（凸紋）"
+          ]
+        }
+      },
+      "pdf": "pdfs/ARTIFACT_04.pdf"
+    },
+    {
+      "id": "ARTIFACT_05",
+      "zone": "vessel",
+      "name": "籤筒",
+      "image": "images/ARTIFACT_05.jpg",
+      "fields": {
+        "尺寸": "寬X(11)x高Z(24)x厚Y(11.5)",
+        "製作年代": "大正6年（1917）",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "陰刻"
+          ]
+        }
+      },
+      "pdf": "pdfs/ARTIFACT_05.pdf"
+    },
+    {
+      "id": "ARTIFACT_06",
+      "zone": "vessel",
+      "name": "香爐",
+      "image": "images/ARTIFACT_06.jpg",
+      "fields": {
+        "尺寸": "寬X(51.8)x高Z(29.7)x厚Y(39)",
+        "製作年代": "大正7年（1918）",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/ARTIFACT_06.pdf"
+    },
+    {
+      "id": "ARTIFACT_07",
+      "zone": "vessel",
+      "name": "神龕",
+      "image": "images/ARTIFACT_07.jpg",
+      "fields": {
+        "尺寸": "寬X(218.5)x高Y(173.3)x厚Z(5.3)",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "浮雕"
+          ]
+        }
+      },
+      "pdf": "pdfs/ARTIFACT_07.pdf"
+    }
+  ]
+}

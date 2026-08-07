@@ -127,6 +127,13 @@ a { color: inherit; text-decoration: none; }
   padding: 1rem 0;
 }
 
+/* 展櫃分隔線（同展區內不同展櫃之間） */
+.cabinet-divider {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 2.2rem 0;
+}
+
 /* ===== 介紹頁 ===== */
 .back-link {
   display: inline-block;
@@ -197,6 +204,27 @@ a { color: inherit; text-decoration: none; }
   color: var(--accent);
   font-weight: 600;
 }
+
+/* ===== 文物介紹（詳細內頁的說明文字） ===== */
+.desc-section {
+  padding: 2.2rem 0 0.5rem;
+  border-top: 1px solid var(--line);
+}
+.desc-section h3 {
+  font-size: 1.4rem;
+  letter-spacing: 0.25em;
+  color: var(--ink);
+  margin: 0 0 1rem;
+  padding-left: 0.7rem;
+  border-left: 4px solid var(--accent);
+}
+.desc-section p {
+  margin: 0 0 0.9rem;
+  color: var(--ink);
+  line-height: 1.9;
+  font-size: 1.05rem;
+}
+.desc-section p:last-child { margin-bottom: 0; }
 
 /* ===== 內嵌 PDF ===== */
 .pdf-section { padding: 2.5rem 0 4rem; }

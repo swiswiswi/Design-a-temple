@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>文物網站 · 操作手冊</title>
+<style>
+  :root{--bg:#f4ede0;--card:#fbf7f0;--ink:#4a3728;--soft:#6b5844;--line:#cdbba1;--accent:#8a5a2b;}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.85;}
+  .wrap{max-width:820px;margin:0 auto;padding:2.5rem 1.5rem 4rem;}
+  h1{font-size:2rem;letter-spacing:.1em;margin:0 0 .3rem;}
+  .sub{color:var(--soft);letter-spacing:.1em;margin:0 0 2rem;}
+  h2{font-size:1.4rem;margin:2.4rem 0 .8rem;padding-left:.7rem;border-left:5px solid var(--accent);letter-spacing:.05em;}
+  h3{font-size:1.1rem;margin:1.6rem 0 .5rem;color:var(--accent);}
+  p,li{font-size:1.05rem;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.2rem 1.4rem;margin:1rem 0;}
+  code{background:#efe6d5;padding:.1em .4em;border-radius:3px;font-family:ui-monospace,Menlo,monospace;font-size:.92em;}
+  table{width:100%;border-collapse:collapse;margin:1rem 0;background:var(--card);}
+  th,td{border:1px solid var(--line);padding:.7rem .8rem;text-align:left;vertical-align:top;font-size:1rem;}
+  th{background:#efe6d5;white-space:nowrap;}
+  .step{display:flex;gap:.9rem;margin:.9rem 0;}
+  .num{flex:0 0 auto;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--accent);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:600;}
+  .warn{background:#f6ecd9;border-left:4px solid var(--accent);padding:.9rem 1.1rem;border-radius:4px;margin:1rem 0;}
+  strong{color:var(--ink);}
+  hr{border:none;border-top:1px solid var(--line);margin:2.5rem 0;}
+  .tip{color:var(--soft);font-size:.98rem;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>文物網站 · 操作手冊</h1>
+<p class="sub">給第一次維護這個網站的人 · 白話版</p>
+
+<div class="card">
+<strong>先了解一件事：</strong>這個網站的所有內容，都來自資料夾裡的幾個檔案。
+你只要改那幾個檔案、再按一下「更新網站」按鈕，網站就會變。<strong>不需要會寫程式。</strong>
+</div>
+
+<h2>一、你會用到的東西</h2>
+<table>
+<tr><th>檔案 / 資料夾</th><th>做什麼用</th></tr>
+<tr><td><code>文物資料填寫表.csv</code></td><td>改文物名稱、尺寸、製作年代、工藝形式、展櫃分組（用 Excel 或 Numbers 開）</td></tr>
+<tr><td><code>data/descriptions.json</code></td><td>改文物的「文物介紹」長文字</td></tr>
+<tr><td><code>images/</code> 資料夾</td><td>放文物照片</td></tr>
+<tr><td><code>pdfs/</code> 資料夾</td><td>放文物 PDF 檔</td></tr>
+<tr><td><code>更新網站.command</code></td><td>⭐ 改完內容後，<strong>雙擊它</strong>就會套用到網站</td></tr>
+</table>
+
+<h2>二、改文物的名稱 / 尺寸 / 年代 / 工藝 / 展櫃</h2>
+<div class="step"><div class="num">1</div><div>用 Excel 或 Numbers 打開 <code>文物資料填寫表.csv</code>。</div></div>
+<div class="step"><div class="num">2</div><div>直接修改對應的格子。<strong>「檔名」那一欄不要改</strong>（它負責對應照片和 PDF）。</div></div>
+<div class="step"><div class="num">3</div><div>存檔。<span class="tip">（若用 Numbers，請選 檔案 → 輸出至 → CSV，覆蓋原本的檔案。）</span></div></div>
+<div class="step"><div class="num">4</div><div><strong>雙擊「更新網站.command」</strong>，看到「更新完成」就好了。</div></div>
+<div class="step"><div class="num">5</div><div>回到網站，按 <code>Command + Shift + R</code> 重新整理，就會看到改好的內容。</div></div>
+
+<h3>各欄位怎麼填</h3>
+<table>
+<tr><th>欄位</th><th>說明</th></tr>
+<tr><td>檔名</td><td>照片與 PDF 的共同名字，例如 <code>WOOD_05</code>。<strong>不要改</strong>。</td></tr>
+<tr><td>展櫃</td><td>同一個展櫃的文物填一樣的值（例如都填 <code>1</code>）。不同展櫃之間會自動出現分隔線。同展櫃的請排在一起。</td></tr>
+<tr><td>文物名稱</td><td>顯示在卡片和內頁的名字。</td></tr>
+<tr><td>尺寸 / 製作年代</td><td>直接打字。沒有年代就寫「無記載」。</td></tr>
+<tr><td>工藝形式</td><td>要打勾的項目，多個用頓號「、」隔開，例如 <code>浮雕、素平</code>。若是特殊工法，寫 <code>其他：螺鈿</code>。</td></tr>
+</table>
+
+<h2>三、改文物的「文物介紹」（長文字）</h2>
+<div class="step"><div class="num">1</div><div>用「文字編輯」打開 <code>data/descriptions.json</code>。</div></div>
+<div class="step"><div class="num">2</div><div>照下面格式填：key 是文物檔名，每一段文字用引號包起來、逗號分隔。</div></div>
+<div class="card"><code style="display:block;white-space:pre;background:none;padding:0">{
+  "ARTIFACT_06": [
+    "第一段介紹文字。",
+    "第二段介紹文字。"
+  ],
+  "ARTIFACT_05": [
+    "只有一段也可以。"
+  ]
+}</code></div>
+<div class="step"><div class="num">3</div><div>存檔 → 雙擊「更新網站.command」→ 重新整理網站。</div></div>
+<p class="tip">沒有寫介紹的文物，內頁就不會出現「文物介紹」這一段，是正常的。</p>
+
+<h2>四、換照片、換 PDF、或新增一件文物</h2>
+<div class="step"><div class="num">1</div><div><strong>換照片／PDF：</strong>把新檔案放進 <code>images/</code> 或 <code>pdfs/</code>，檔名和原本一樣（會直接取代）。</div></div>
+<div class="step"><div class="num">2</div><div><strong>新增文物：</strong>照片放 <code>images/</code>、PDF 放 <code>pdfs/</code>，檔名用同一組名字，前綴決定展區：<br>
+<code>WOOD_</code>＝木雕區、<code>PAINTING_</code>＝彩繪區、<code>ARTIFACT_</code>＝器物區。<br>
+例如 <code>WOOD_30.jpg</code> 和 <code>WOOD_30.pdf</code>。</div></div>
+<div class="step"><div class="num">3</div><div>在 <code>文物資料填寫表.csv</code> 加一列，「檔名」填 <code>WOOD_30</code>，其餘欄位照填。</div></div>
+<div class="step"><div class="num">4</div><div>雙擊「更新網站.command」→ 重新整理網站。</div></div>
+
+<hr>
+
+<h2>常見問題</h2>
+
+<h3>Q：雙擊「更新網站.command」跳出「無法打開，來自未識別的開發者」？</h3>
+<p>第一次使用時，請改成 <strong>在檔案上按右鍵 → 打開 → 再按一次「打開」</strong>。之後就能正常雙擊。</p>
+
+<h3>Q：按了更新按鈕，視窗說「還沒有安裝 Python3」？</h3>
+<p>這台電腦缺少更新所需的工具。最簡單的方式是<strong>把要改的內容交給網站維護者</strong>幫忙更新；
+或依視窗指示，在「終端機」執行 <code>xcode-select --install</code> 安裝後再試。</p>
+
+<h3>Q：改完了但網站沒變？</h3>
+<p>請確認：①有存檔 ②有雙擊「更新網站.command」並看到「更新完成」 ③在網站按 <code>Command + Shift + R</code> 強制重新整理。</p>
+
+<h3>Q：怎麼在自己電腦上預覽網站？</h3>
+<p>打開「終端機」，把整個網站資料夾拖進去（會自動填路徑），輸入 <code>cd </code> 再貼上路徑按 Enter；
+接著輸入 <code>python3 -m http.server</code> 按 Enter；最後用瀏覽器打開 <code>http://localhost:8000</code>。
+<span class="tip">（正式上線是由工程師把整個資料夾放到網頁空間，客戶通常不需自己架。）</span></p>
+
+<div class="warn"><strong>最重要的一句話：</strong>改內容 → 存檔 → 雙擊「更新網站.command」→ 重新整理網站。記住這四步就夠了。</div>
+
+<p class="tip" style="margin-top:2rem">如果遇到本手冊沒寫到的狀況，把畫面截圖給網站維護者，通常很快就能解決。</p>
+
+</div>
+</body>
+</html>

@@ -1,25 +1,71 @@
 {
-  "siteTitle": "設計一間廟｜文物典藏",
-  "siteSubtitle": "館藏精選文物",
+  "siteTitle": "設計一間廟｜給孩子的第一堂廟宇課",
+  "siteSubtitle": "展示文物總覽",
   "zones": [
     {
       "id": "woodcarving",
-      "name": "木雕"
+      "name": "木雕區"
     },
     {
       "id": "painting",
-      "name": "彩繪"
+      "name": "彩繪區"
     },
     {
       "id": "vessel",
-      "name": "器物"
+      "name": "器物區"
     }
   ],
   "artifacts": [
     {
+      "id": "WOOD_001",
+      "zone": "woodcarving",
+      "name": "RA-柱-001",
+      "image": "images/WOOD_001.jpg",
+      "fields": {
+        "尺寸": "寬(X) 18.8 x 高(Y) 365.8x 厚(Z) 18.8",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_001.pdf",
+      "cabinet": "1"
+    },
+    {
+      "id": "WOOD_002",
+      "zone": "woodcarving",
+      "name": "RA-柱-002",
+      "image": "images/WOOD_002.jpg",
+      "fields": {
+        "尺寸": "寬(X) 19.5 x 高(Y) 367.7x 厚(Z) 20.6",
+        "製作年代": "無記載",
+        "工藝形式": {
+          "options": [
+            "浮雕",
+            "陰刻",
+            "素平",
+            "其他"
+          ],
+          "checked": [
+            "素平"
+          ]
+        }
+      },
+      "pdf": "pdfs/WOOD_002.pdf",
+      "cabinet": "1"
+    },
+    {
       "id": "WOOD_01",
       "zone": "woodcarving",
-      "name": "楣",
+      "name": "RA-楣-010",
       "image": "images/WOOD_01.jpg",
       "fields": {
         "尺寸": "寬(X) 456 x 高(Y) 31x 厚(Z) 10.5",
@@ -36,12 +82,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_01.pdf"
+      "pdf": "pdfs/WOOD_01.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_02",
       "zone": "woodcarving",
-      "name": "頭巾",
+      "name": "RA-頭巾-001",
       "image": "images/WOOD_02.jpg",
       "fields": {
         "尺寸": "寬(X) 68 x 高(Y) 20.6 x 厚(Z) 8",
@@ -58,12 +105,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_02.pdf"
+      "pdf": "pdfs/WOOD_02.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_03",
       "zone": "woodcarving",
-      "name": "穿材",
+      "name": "RA-穿材-021",
       "image": "images/WOOD_03.jpg",
       "fields": {
         "尺寸": "寬X(89.6)ｘ高Z(22.2)ｘ厚Y(6.8)",
@@ -81,12 +129,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_03.pdf"
+      "pdf": "pdfs/WOOD_03.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_04",
       "zone": "woodcarving",
-      "name": "束/看隨",
+      "name": "RA-束/看隨-017",
       "image": "images/WOOD_04.jpg",
       "fields": {
         "尺寸": "寬X(59)x 高Y(18.8)x 厚Z(5)",
@@ -103,12 +152,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_04.pdf"
+      "pdf": "pdfs/WOOD_04.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_05",
       "zone": "woodcarving",
-      "name": "束/看隨",
+      "name": "RA-束/看隨-026",
       "image": "images/WOOD_05.jpg",
       "fields": {
         "尺寸": "寬X(54.3)ｘ高Z(18.2)ｘ厚Y(6)",
@@ -125,12 +175,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_05.pdf"
+      "pdf": "pdfs/WOOD_05.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_06",
       "zone": "woodcarving",
-      "name": "束/看隨",
+      "name": "RA-束/看隨-040",
       "image": "images/WOOD_06.jpg",
       "fields": {
         "尺寸": "寬X(40.7)ｘ高Z(19)ｘ厚Y(8)",
@@ -147,12 +198,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_06.pdf"
+      "pdf": "pdfs/WOOD_06.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_07",
       "zone": "woodcarving",
-      "name": "壽樑",
+      "name": "RA-壽樑-001",
       "image": "images/WOOD_07.jpg",
       "fields": {
         "尺寸": "寬X(360.7)ｘ高Y(18)ｘ厚Z(16.6)",
@@ -169,12 +221,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_07.pdf"
+      "pdf": "pdfs/WOOD_07.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_08",
       "zone": "woodcarving",
-      "name": "通樑",
+      "name": "RA-通樑-010",
       "image": "images/WOOD_08.jpg",
       "fields": {
         "尺寸": "寬X(373)ｘ高Y(34.5)ｘ厚Z(33)",
@@ -191,12 +244,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_08.pdf"
+      "pdf": "pdfs/WOOD_08.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_09",
       "zone": "woodcarving",
-      "name": "六角斗",
+      "name": "RA-六角斗-006",
       "image": "images/WOOD_09.jpg",
       "fields": {
         "尺寸": "寬X(14.5)ｘ高Z(10.4)ｘ厚Y(18.5)",
@@ -213,12 +267,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_09.pdf"
+      "pdf": "pdfs/WOOD_09.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_10",
       "zone": "woodcarving",
-      "name": "八角斗",
+      "name": "RA-八角斗-002",
       "image": "images/WOOD_10.jpg",
       "fields": {
         "尺寸": "寬X(21)ｘ高Z(12.5)ｘ厚Y(17.5)",
@@ -235,12 +290,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_10.pdf"
+      "pdf": "pdfs/WOOD_10.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_11",
       "zone": "woodcarving",
-      "name": "栱",
+      "name": "RA-栱-049",
       "image": "images/WOOD_11.jpg",
       "fields": {
         "尺寸": "寬X(96.5)ｘ高Z(16)ｘ厚Y(6)",
@@ -257,12 +313,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_11.pdf"
+      "pdf": "pdfs/WOOD_11.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_12",
       "zone": "woodcarving",
-      "name": "桃彎斗",
+      "name": "RA-桃彎斗-001",
       "image": "images/WOOD_12.jpg",
       "fields": {
         "尺寸": "寬X(14.5)ｘ高Z(17.2)ｘ厚Y(20.9)",
@@ -279,12 +336,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_12.pdf"
+      "pdf": "pdfs/WOOD_12.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_13",
       "zone": "woodcarving",
-      "name": "栱",
+      "name": "RA-栱-044",
       "image": "images/WOOD_13.jpg",
       "fields": {
         "尺寸": "寬X(48.3)ｘ高Z(21)ｘ厚Y(6)",
@@ -301,12 +359,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_13.pdf"
+      "pdf": "pdfs/WOOD_13.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_14",
       "zone": "woodcarving",
-      "name": "栱﹝原清單：屐﹙附斗﹚﹞(改為：通屐)",
+      "name": "RA-通屐-007",
       "image": "images/WOOD_14.jpg",
       "fields": {
         "尺寸": "寬X(76.2)ｘ高Y(23.1)ｘ厚Z(19)",
@@ -323,12 +382,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_14.pdf"
+      "pdf": "pdfs/WOOD_14.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_15",
       "zone": "woodcarving",
-      "name": "栱（原清單：瓜筒、拱、斗仔雞舌、插角草花）",
+      "name": "RA-栱-027",
       "image": "images/WOOD_15.jpg",
       "fields": {
         "尺寸": "寬X(48.6)ｘ高Z(15.1)ｘ厚Y(6)",
@@ -345,12 +405,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_15.pdf"
+      "pdf": "pdfs/WOOD_15.pdf",
+      "cabinet": "3"
     },
     {
       "id": "WOOD_16",
       "zone": "woodcarving",
-      "name": "豎材",
+      "name": "RA-豎材-004",
       "image": "images/WOOD_16.jpg",
       "fields": {
         "尺寸": "寬X(19)ｘ高Z(32)ｘ厚Y(10)",
@@ -367,12 +428,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_16.pdf"
+      "pdf": "pdfs/WOOD_16.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_17",
       "zone": "woodcarving",
-      "name": "豎材",
+      "name": "RA-豎材-003",
       "image": "images/WOOD_17.jpg",
       "fields": {
         "尺寸": "寬X(18)ｘ高Z(32.5)ｘ厚Y(10)",
@@ -389,12 +451,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_17.pdf"
+      "pdf": "pdfs/WOOD_17.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_18",
       "zone": "woodcarving",
-      "name": "豎材",
+      "name": "RA-豎材-008",
       "image": "images/WOOD_18.jpg",
       "fields": {
         "尺寸": "寬X(18)ｘ高Z(33.6)ｘ厚Y(6.7)",
@@ -411,12 +474,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_18.pdf"
+      "pdf": "pdfs/WOOD_18.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_19",
       "zone": "woodcarving",
-      "name": "豎材",
+      "name": "RA-豎材-007",
       "image": "images/WOOD_19.jpg",
       "fields": {
         "尺寸": "寬X(18)ｘ高Z(33)ｘ厚Y(8)",
@@ -433,12 +497,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_19.pdf"
+      "pdf": "pdfs/WOOD_19.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_20",
       "zone": "woodcarving",
-      "name": "通隨",
+      "name": "RA-通隨-001",
       "image": "images/WOOD_20.jpg",
       "fields": {
         "尺寸": "寬X(100.7)ｘ高Z(19.5)ｘ厚Y(5.9)",
@@ -455,12 +520,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_20.pdf"
+      "pdf": "pdfs/WOOD_20.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_21",
       "zone": "woodcarving",
-      "name": "通隨",
+      "name": "RA-通隨-002",
       "image": "images/WOOD_21.jpg",
       "fields": {
         "尺寸": "寬X(101.4)ｘ高Z(19.8)ｘ厚Y(6.8)",
@@ -477,12 +543,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_21.pdf"
+      "pdf": "pdfs/WOOD_21.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_22",
       "zone": "woodcarving",
-      "name": "插角",
+      "name": "RA-插角-054",
       "image": "images/WOOD_22.jpg",
       "fields": {
         "尺寸": "寬X(54)ｘ高Z(32.2)ｘ厚Y(8)",
@@ -499,12 +566,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_22.pdf"
+      "pdf": "pdfs/WOOD_22.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_23",
       "zone": "woodcarving",
-      "name": "插角",
+      "name": "RA-插角-030",
       "image": "images/WOOD_23.jpg",
       "fields": {
         "尺寸": "寬X(43.7)ｘ高Y(31.7)ｘ厚Z(5.9)",
@@ -521,12 +589,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_23.pdf"
+      "pdf": "pdfs/WOOD_23.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_24",
       "zone": "woodcarving",
-      "name": "格心",
+      "name": "RA-格心-001",
       "image": "images/WOOD_24.jpg",
       "fields": {
         "尺寸": "寬X(51.5)ｘ高Z(104)ｘ厚Y(4)",
@@ -543,12 +612,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_24.pdf"
+      "pdf": "pdfs/WOOD_24.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_25",
       "zone": "woodcarving",
-      "name": "格心",
+      "name": "RA-格心-002",
       "image": "images/WOOD_25.jpg",
       "fields": {
         "尺寸": "寬X(52)ｘ高Z(104.3)ｘ厚Y(3.8)",
@@ -565,12 +635,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_25.pdf"
+      "pdf": "pdfs/WOOD_25.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_26",
       "zone": "woodcarving",
-      "name": "通隨",
+      "name": "RA-通隨-003",
       "image": "images/WOOD_26.jpg",
       "fields": {
         "尺寸": "寬X(211.3)ｘ高Z(20.5)ｘ厚Y(5.5)",
@@ -587,12 +658,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_26.pdf"
+      "pdf": "pdfs/WOOD_26.pdf",
+      "cabinet": "2"
     },
     {
       "id": "WOOD_27",
       "zone": "woodcarving",
-      "name": "插角",
+      "name": "RA-插角鳳凰-001",
       "image": "images/WOOD_27.jpg",
       "fields": {
         "尺寸": "寬X(65.3)ｘ高Z(45.3)ｘ厚Y(13.2)",
@@ -609,12 +681,13 @@
           ]
         }
       },
-      "pdf": "pdfs/WOOD_27.pdf"
+      "pdf": "pdfs/WOOD_27.pdf",
+      "cabinet": "4"
     },
     {
       "id": "PAINTING_01",
       "zone": "painting",
-      "name": "格扇",
+      "name": "RA-格扇-001",
       "image": "images/PAINTING_01.jpg",
       "fields": {
         "尺寸": "寬X(70)x高Y(264.5)x厚Z(8)",
@@ -638,7 +711,7 @@
     {
       "id": "PAINTING_02",
       "zone": "painting",
-      "name": "格扇",
+      "name": "RA-格扇-002",
       "image": "images/PAINTING_02.jpg",
       "fields": {
         "尺寸": "寬X(70)x高Y(265)x厚Z(8)",
@@ -662,7 +735,7 @@
     {
       "id": "PAINTING_03",
       "zone": "painting",
-      "name": "雙開板門",
+      "name": "RA-雙開板門-002",
       "image": "images/PAINTING_03.jpg",
       "fields": {
         "尺寸": "寬X(67.8)x高Y(263.5)x厚Z(7.9)",
@@ -684,7 +757,7 @@
     {
       "id": "PAINTING_04",
       "zone": "painting",
-      "name": "雙開板門",
+      "name": "RA-雙開板門-001",
       "image": "images/PAINTING_04.jpg",
       "fields": {
         "尺寸": "寬X(67.4)x高Y(263.4)x厚Z(8.1)",
@@ -706,7 +779,7 @@
     {
       "id": "ARTIFACT_01",
       "zone": "vessel",
-      "name": "神筊",
+      "name": "RH-神筊-001",
       "image": "images/ARTIFACT_01.jpg",
       "fields": {
         "尺寸": "寬X(5.7)x高Z(2.8)x厚Y(1)",
@@ -728,7 +801,7 @@
     {
       "id": "ARTIFACT_02",
       "zone": "vessel",
-      "name": "燈籠",
+      "name": "TKH-燈籠-001",
       "image": "images/ARTIFACT_02.jpg",
       "fields": {
         "尺寸": "寬X(45)x高Z(65)x厚Y(45)",
@@ -750,7 +823,7 @@
     {
       "id": "ARTIFACT_03",
       "zone": "vessel",
-      "name": "燈籠",
+      "name": "TKH-燈籠-002",
       "image": "images/ARTIFACT_03.jpg",
       "fields": {
         "尺寸": "寬X(45)x高Z(69.5)x厚Y(45)",
@@ -772,7 +845,7 @@
     {
       "id": "ARTIFACT_04",
       "zone": "vessel",
-      "name": "神將帽",
+      "name": "TKH-神將帽-004",
       "image": "images/ARTIFACT_04.jpg",
       "fields": {
         "尺寸": "寬X(86.7)x高Z(79.5)x厚Y(48)",
@@ -794,7 +867,7 @@
     {
       "id": "ARTIFACT_05",
       "zone": "vessel",
-      "name": "籤筒",
+      "name": "LZS-籤筒-001",
       "image": "images/ARTIFACT_05.jpg",
       "fields": {
         "尺寸": "寬X(11)x高Z(24)x厚Y(11.5)",
@@ -811,12 +884,17 @@
           ]
         }
       },
-      "pdf": "pdfs/ARTIFACT_05.pdf"
+      "pdf": "pdfs/ARTIFACT_05.pdf",
+      "description": [
+        "這個籤筒是一整段竹子製成，筒身一體成形，只有底部另外裝上，筒身刻有「蓮座山觀音宮」字樣。",
+        "不同於許多沒有雕刻裝飾的籤筒，這件作品刻滿精美圖案。匠師運用「壓地隱起華」技法，將圖案周圍慢慢刻低，使花鳥紋樣更具立體感。",
+        "正面刻著「喜上眉梢」（梅花、喜鵲），背面刻著「富貴長壽」（牡丹、綬帶鳥），寄託人們對幸福、富貴與長壽的美好祝福。"
+      ]
     },
     {
       "id": "ARTIFACT_06",
       "zone": "vessel",
-      "name": "香爐",
+      "name": "LZS-香爐-001",
       "image": "images/ARTIFACT_06.jpg",
       "fields": {
         "尺寸": "寬X(51.8)x高Z(29.7)x厚Y(39)",
@@ -833,12 +911,16 @@
           ]
         }
       },
-      "pdf": "pdfs/ARTIFACT_06.pdf"
+      "pdf": "pdfs/ARTIFACT_06.pdf",
+      "description": [
+        "臺灣少見的木製香爐，保留清代香爐的造型特色。",
+        "兩側把手刻成降龍（龍頭朝下、龍身盤繞），四隻爐腳刻成狻猊（一種像獅子的神獸）。雕刻處貼有金箔，也有螺鈿（貝殼）裝飾。正面雕刻雙龍戲珠、騎馬武將故事；背面雕刻花卉惹草及富貴白頭（牡丹與白頭翁）。"
+      ]
     },
     {
       "id": "ARTIFACT_07",
       "zone": "vessel",
-      "name": "神龕",
+      "name": "RA-神龕-002",
       "image": "images/ARTIFACT_07.jpg",
       "fields": {
         "尺寸": "寬X(218.5)x高Y(173.3)x厚Z(5.3)",

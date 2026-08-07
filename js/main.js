@@ -32,17 +32,34 @@
     .map((z) => `<a href="#${z.id}">${z.name}</a>`)
     .join('');
 
-  // 各展區區塊
+  // 各展區區塊（同展區內再依「展櫃」分組，組間畫分隔線）
   zonesEl.innerHTML = zones
     .map((zone) => {
       const items = artifacts.filter((a) => a.zone === zone.id);
-      const cards = items.length
-        ? `<div class="card-grid">${items.map(cardHTML).join('')}</div>`
-        : '<p class="empty-hint">此展區尚未加入展品。</p>';
+      let body;
+      if (!items.length) {
+        body = '<p class="empty-hint">此展區尚未加入展品。</p>';
+      } else {
+        // 依出現順序將「連續同展櫃」的文物歸為一組
+        const groups = [];
+        items.forEach((a) => {
+          const cab = a.cabinet || '';
+          const last = groups[groups.length - 1];
+          if (last && last.cabinet === cab) {
+            last.items.push(a);
+          } else {
+            groups.push({ cabinet: cab, items: [a] });
+          }
+        });
+        // 每組一個卡片牆，組與組之間插入分隔線
+        body = groups
+          .map((g) => `<div class="card-grid">${g.items.map(cardHTML).join('')}</div>`)
+          .join('<hr class="cabinet-divider">');
+      }
       return `
         <section class="zone" id="${zone.id}">
           <h2 class="zone-title">${zone.name}</h2>
-          ${cards}
+          ${body}
         </section>`;
     })
     .join('');

@@ -54,6 +54,17 @@
     return v;
   }
 
+  // 文物介紹（若有；可為字串或段落陣列）
+  let descBlock = '';
+  if (a.description) {
+    const paras = Array.isArray(a.description) ? a.description : [a.description];
+    descBlock = `
+      <section class="desc-section">
+        <h3>文物介紹</h3>
+        ${paras.map((p) => `<p>${p}</p>`).join('')}
+      </section>`;
+  }
+
   // 內嵌 PDF（若有）
   const pdfBlock = a.pdf
     ? `
@@ -75,6 +86,7 @@
         <table class="field-table"><tbody>${rows}</tbody></table>
       </div>
     </div>
+    ${descBlock}
     ${pdfBlock}
   `;
 })();
